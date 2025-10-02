@@ -1,0 +1,7 @@
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\bin\Debug\Ciklusok3.exe.config
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\bin\Debug\Ciklusok3.exe
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\bin\Debug\Ciklusok3.pdb
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\obj\Debug\Ciklusok3.csproj.AssemblyReference.cache
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\obj\Debug\Ciklusok3.csproj.CoreCompileInputs.cache
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\obj\Debug\Ciklusok3.exe
+C:\Users\kuruczg\source\repos\Ciklusok3\Ciklusok3\obj\Debug\Ciklusok3.pdb
